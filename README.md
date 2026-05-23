@@ -20,3 +20,6 @@ An Arduino-based temperature monitoring system that tracks ambient room temperat
 * Current Draw: 73 mA (Measured total)
 * Battery Life: ~6.8 hours on a standard 9V battery
 * Wiring Standard: 22 AWG wire used throughout for secure connections and structural stability.
+
+## Acknowledgements
+This project was developed as part of the ENG EK 131 course curriculum at Boston University.
