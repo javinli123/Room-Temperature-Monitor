@@ -2,16 +2,6 @@
 
 An Arduino-based temperature monitoring system that tracks ambient room temperature in real-time, displays live data, and triggers visual and audible alerts if conditions fall outside a comfortable range (60°F – 80°F).
 
-## Repository Structure
-├── docs/
-│   ├── cad_render.png                # Enclosure layout blueprint
-│   └── wiring_diagram.png            # Circuit schematic
-├── images/
-│   └── actual_device.jpg             # Physical build photo
-└── src/
-    └── TempMonitor/
-        └── TempMonitor.ino           # Arduino source code
-
 ## Features
 * Live Display: 16x2 I2C LCD screen shows the current temperature in Fahrenheit.
 * Status Indicators: A green LED indicates safe ambient temperatures.
