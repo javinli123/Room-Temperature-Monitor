@@ -22,4 +22,4 @@ An Arduino-based temperature monitoring system that tracks ambient room temperat
 * Wiring Standard: 22 AWG wire used throughout for secure connections and structural stability.
 
 ## Acknowledgements
-This project was developed as part of the ENG EK 131 course curriculum at Boston University.
+This project was developed as part of the ENG EK 131 course curriculum at Boston University during the Spring 2025 semester.
