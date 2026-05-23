@@ -4,7 +4,7 @@ An Arduino-based temperature monitoring system that tracks ambient room temperat
 
 ## Features
 * Live Display: 16x2 I2C LCD screen shows the current temperature in Fahrenheit.
-* Status Indicators: A green LED indicates safe ambient temperatures.
+* Status Indicators: A green LED remains illuminated to indicate that the device is powered on.
 * Active Alarm System: If the temperature drops below 60°F or exceeds 80°F, a red LED flashes and a piezo buzzer sounds a pulsed warning tone.
 * Form Factor: Fully enclosed inside a standalone ABS plastic box with a dedicated power rocker switch.
 
